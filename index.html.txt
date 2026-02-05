@@ -1,0 +1,25 @@
+</head>
+<body>
+  <header>
+    <h1>Заголовок сайта</h1>
+  </header>
+  <main>
+    <p>Основной контент.</p>
+  </main>
+  <footer>
+    <p>© 2026</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+{
+  font-family: Tovarisch, sans-serif: Architexture;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
